@@ -106,6 +106,7 @@ In CI, credentials come from **GitHub Secrets** (`DEMO_USER`, `DEMO_PASS`). No r
 │   │   ├── env.ts            # Environment-driven config
 │   │   └── test-data.ts      # Builders, unique data, seed constants
 │   └── specs/                # Test specs grouped by feature
+├── audit/                    # Launch-readiness audit tool (crawler, rules, multilingual report)
 ├── scripts/                  # Deterministic helper scripts (screenshots)
 ├── docs/                     # Bug report sample, test report sample, screenshots
 ├── business/                 # Freelance service material (proposals, pricing, estimator)
@@ -137,6 +138,11 @@ Example client deliverables:
 
 - [Sample test execution report](docs/sample-test-report.md)
 - [Sample bug report (BUG-001)](docs/sample-bug-report.md)
+- [Sample launch-readiness audit](docs/sample-audit/report.en.pdf), also in [Spanish](docs/sample-audit/report.es.pdf), [French](docs/sample-audit/report.fr.pdf) and [Arabic](docs/sample-audit/report.ar.pdf)
+
+## Launch-readiness audit
+
+`npm run audit -- <url> --authorized` crawls a site in a real browser and writes a client-ready report: broken links, JavaScript errors, failed requests, speed, mobile layout, security headers and accessibility (axe-core), each with a severity, the exact location and a suggested fix. Reports come in English, Spanish, French and Arabic. See [audit/README.md](audit/README.md).
 
 ## Application bugs vs automation failures
 
@@ -163,7 +169,7 @@ When a test fails, I triage before reporting:
 
 - The application under test is a purpose-built demo, so real client apps will need their own Page Objects and test data strategy.
 - Data is held in memory and resets when the server restarts, so there is no database layer to test here.
-- Visual regression, accessibility audits (axe) and performance testing are not included in this MVP. They are natural extensions.
+- Visual regression and load testing are not included. Accessibility (axe) and speed checks live in the audit tool, not in the test suite.
 - Only Chromium runs by default in CI to keep it fast. Use the manual dispatch with `all` for the full browser matrix.
 - BUG-001 is an intentional defect kept for demonstration purposes.
 

@@ -1,0 +1,924 @@
+{
+ "meta": {
+  "origin": "https://practicesoftwaretesting.com",
+  "host": "practicesoftwaretesting.com",
+  "date": "2026-11-14",
+  "linksChecked": 48,
+  "auditor": "",
+  "sample": true,
+  "notes": []
+ },
+ "findings": [
+  {
+   "rule": "a11y:button-name",
+   "cat": "a11y",
+   "sev": "high",
+   "axeId": "button-name",
+   "axeHelp": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "1× .btn-outline-secondary"
+    }
+   ],
+   "id": "QA-001",
+   "text": {
+    "en": {
+     "title": "Buttons must have discernible text",
+     "fix": "Fix as described in the rule guidance: https://dequeuniversity.com/rules/axe/4.14/button-name"
+    },
+    "es": {
+     "title": "Los botones deben tener texto discernible",
+     "fix": "Corrige según la guía de la regla: https://dequeuniversity.com/rules/axe/4.14/button-name"
+    },
+    "fr": {
+     "title": "Les boutons doivent avoir un texte perceptible",
+     "fix": "Corrigez selon la documentation de la règle : https://dequeuniversity.com/rules/axe/4.14/button-name"
+    },
+    "ar": {
+     "title": "الأزرار يجب أن تحمل نصًا يستطيع قارئ الشاشة قراءته",
+     "fix": "أصلح وفق إرشادات القاعدة: https://dequeuniversity.com/rules/axe/4.14/button-name"
+    }
+   }
+  },
+  {
+   "rule": "console-error",
+   "cat": "functional",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "ERROR TypeError: Cannot read properties of undefined (reading 'name')\n    at Object.next (https://practicesoftwaretesting.com/chunk-4KKFYHTH.js:15:53344)\n    at mu.next (https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:3:3101)\n    at T"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/rentals",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/contact",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+     "detail": "ERROR {message: Unauthorized}"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+     "detail": "ERROR {message: Unauthorized}"
+    }
+   ],
+   "id": "QA-002",
+   "text": {
+    "en": {
+     "title": "Errors logged in the browser console",
+     "fix": "Review each console error. They usually point to missing files, blocked requests or coding mistakes that surface later as visible bugs."
+    },
+    "es": {
+     "title": "Errores registrados en la consola del navegador",
+     "fix": "Revisa cada error de consola. Suelen indicar archivos que faltan, peticiones bloqueadas o fallos de código que acaban siendo errores visibles."
+    },
+    "fr": {
+     "title": "Erreurs enregistrées dans la console du navigateur",
+     "fix": "Examinez chaque erreur de console. Elles signalent souvent des fichiers manquants, des requêtes bloquées ou des erreurs de code qui deviennent des bugs visibles."
+    },
+    "ar": {
+     "title": "أخطاء مسجَّلة في كونسول المتصفح",
+     "fix": "راجع كل خطأ في الكونسول. فهي تدل غالبًا على ملفات مفقودة أو طلبات محجوبة أو أخطاء برمجية تتحول لاحقًا إلى أعطال ظاهرة."
+    }
+   }
+  },
+  {
+   "rule": "request-failed",
+   "cat": "functional",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/rentals",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/contact",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+     "detail": "HTTP 401 https://api.practicesoftwaretesting.com/users/me"
+    }
+   ],
+   "id": "QA-003",
+   "text": {
+    "en": {
+     "title": "Resources that fail to load (4xx/5xx or network error)",
+     "fix": "Fix or remove the failing files and API calls. Missing scripts or styles break features and layout; failing API calls leave sections empty."
+    },
+    "es": {
+     "title": "Recursos que no cargan (4xx/5xx o error de red)",
+     "fix": "Corrige o elimina los archivos y llamadas a API que fallan. Los scripts o estilos ausentes rompen funciones y diseño; las llamadas fallidas dejan secciones vacías."
+    },
+    "fr": {
+     "title": "Ressources qui ne se chargent pas (4xx/5xx ou erreur réseau)",
+     "fix": "Corrigez ou supprimez les fichiers et appels d'API en échec. Des scripts ou styles manquants cassent les fonctions et la mise en page ; des appels en échec laissent des sections vides."
+    },
+    "ar": {
+     "title": "موارد لا تُحمَّل (أخطاء 4xx/5xx أو خطأ في الشبكة)",
+     "fix": "أصلح أو احذف الملفات وطلبات الـ API الفاشلة. غياب السكربتات أو التنسيقات يعطّل الوظائف والتصميم، وفشل طلبات الـ API يترك أقسامًا فارغة."
+    }
+   }
+  },
+  {
+   "rule": "layout-shift",
+   "cat": "performance",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "0.284"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "0.28"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "0.168"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "0.273"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/rentals",
+     "detail": "0.187"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/contact",
+     "detail": "0.149"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "0.114"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+     "detail": "0.254"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+     "detail": "0.315"
+    }
+   ],
+   "id": "QA-004",
+   "text": {
+    "en": {
+     "title": "Layout jumps while loading (CLS)",
+     "fix": "Reserve space for images, ads and embeds (width/height attributes or aspect-ratio) and avoid inserting content above existing content. Target: below 0.1."
+    },
+    "es": {
+     "title": "El diseño salta durante la carga (CLS)",
+     "fix": "Reserva espacio para imágenes, anuncios e incrustados (atributos width/height o aspect-ratio) y evita insertar contenido encima del existente. Objetivo: menos de 0,1."
+    },
+    "fr": {
+     "title": "La mise en page saute pendant le chargement (CLS)",
+     "fix": "Réservez l'espace des images, publicités et contenus intégrés (attributs width/height ou aspect-ratio) et évitez d'insérer du contenu au-dessus de l'existant. Objectif : moins de 0,1."
+    },
+    "ar": {
+     "title": "عناصر الصفحة تتحرك أثناء التحميل (CLS)",
+     "fix": "احجز مساحة للصور والإعلانات والمحتوى المضمَّن (خصائص width/height أو aspect-ratio) وتجنّب إدراج محتوى فوق المحتوى الموجود. الهدف: أقل من 0.1."
+    }
+   }
+  },
+  {
+   "rule": "missing-hsts",
+   "cat": "security",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": ""
+    }
+   ],
+   "id": "QA-005",
+   "text": {
+    "en": {
+     "title": "No Strict-Transport-Security header",
+     "fix": "Send Strict-Transport-Security: max-age=31536000; includeSubDomains so browsers always use HTTPS."
+    },
+    "es": {
+     "title": "Falta la cabecera Strict-Transport-Security",
+     "fix": "Envía Strict-Transport-Security: max-age=31536000; includeSubDomains para que los navegadores usen siempre HTTPS."
+    },
+    "fr": {
+     "title": "En-tête Strict-Transport-Security absent",
+     "fix": "Envoyez Strict-Transport-Security: max-age=31536000; includeSubDomains pour que les navigateurs utilisent toujours HTTPS."
+    },
+    "ar": {
+     "title": "ترويسة Strict-Transport-Security غير موجودة",
+     "fix": "أرسل الترويسة Strict-Transport-Security: max-age=31536000; includeSubDomains ليستخدم المتصفح HTTPS دائمًا."
+    }
+   }
+  },
+  {
+   "rule": "missing-csp",
+   "cat": "security",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": ""
+    }
+   ],
+   "id": "QA-006",
+   "text": {
+    "en": {
+     "title": "No Content-Security-Policy header",
+     "fix": "Define a Content-Security-Policy that only allows the script, style and frame sources the site really uses. It limits the damage of a script injection (XSS)."
+    },
+    "es": {
+     "title": "Falta la cabecera Content-Security-Policy",
+     "fix": "Define una Content-Security-Policy que solo permita los orígenes de scripts, estilos y marcos que el sitio usa de verdad. Limita el daño de una inyección de scripts (XSS)."
+    },
+    "fr": {
+     "title": "En-tête Content-Security-Policy absent",
+     "fix": "Définissez une Content-Security-Policy n'autorisant que les sources de scripts, styles et cadres réellement utilisées. Elle limite l'impact d'une injection de script (XSS)."
+    },
+    "ar": {
+     "title": "ترويسة Content-Security-Policy غير موجودة",
+     "fix": "عرّف سياسة Content-Security-Policy تسمح فقط بمصادر السكربتات والتنسيقات والإطارات التي يستخدمها الموقع فعلًا؛ فهي تحدّ من ضرر حقن السكربتات (XSS)."
+    }
+   }
+  },
+  {
+   "rule": "missing-frame-protection",
+   "cat": "security",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": ""
+    }
+   ],
+   "id": "QA-007",
+   "text": {
+    "en": {
+     "title": "No clickjacking protection",
+     "fix": "Send X-Frame-Options: DENY (or SAMEORIGIN), or a CSP frame-ancestors directive, so other sites cannot embed your pages in a frame."
+    },
+    "es": {
+     "title": "Sin protección frente a clickjacking",
+     "fix": "Envía X-Frame-Options: DENY (o SAMEORIGIN), o una directiva CSP frame-ancestors, para que otros sitios no puedan incrustar tus páginas en un marco."
+    },
+    "fr": {
+     "title": "Aucune protection contre le clickjacking",
+     "fix": "Envoyez X-Frame-Options: DENY (ou SAMEORIGIN), ou une directive CSP frame-ancestors, afin que d'autres sites ne puissent pas intégrer vos pages dans un cadre."
+    },
+    "ar": {
+     "title": "لا توجد حماية من هجمات Clickjacking",
+     "fix": "أرسل الترويسة X-Frame-Options: DENY (أو SAMEORIGIN) أو استخدم التوجيه frame-ancestors في CSP حتى لا تتمكن مواقع أخرى من تضمين صفحاتك داخل إطار."
+    }
+   }
+  },
+  {
+   "rule": "no-https-redirect",
+   "cat": "security",
+   "sev": "medium",
+   "instances": [
+    {
+     "url": "http://practicesoftwaretesting.com/",
+     "detail": "HTTP 200"
+    }
+   ],
+   "id": "QA-008",
+   "text": {
+    "en": {
+     "title": "HTTP version does not redirect to HTTPS",
+     "fix": "Add a permanent (301) redirect from http:// to https:// for every URL."
+    },
+    "es": {
+     "title": "La versión HTTP no redirige a HTTPS",
+     "fix": "Añade una redirección permanente (301) de http:// a https:// para todas las URL."
+    },
+    "fr": {
+     "title": "La version HTTP ne redirige pas vers HTTPS",
+     "fix": "Ajoutez une redirection permanente (301) de http:// vers https:// pour toutes les URL."
+    },
+    "ar": {
+     "title": "نسخة HTTP لا تُحوَّل إلى HTTPS",
+     "fix": "أضف تحويلًا دائمًا (301) من http:// إلى https:// لجميع الروابط."
+    }
+   }
+  },
+  {
+   "rule": "a11y:label-content-name-mismatch",
+   "cat": "a11y",
+   "sev": "medium",
+   "axeId": "label-content-name-mismatch",
+   "axeHelp": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/rentals",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/contact",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+     "detail": "1× #language"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+     "detail": "1× #language"
+    }
+   ],
+   "id": "QA-009",
+   "text": {
+    "en": {
+     "title": "Elements must have their visible text as part of their accessible name",
+     "fix": "Fix as described in the rule guidance: https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch"
+    },
+    "es": {
+     "title": "Los elementos deben tener su texto visible como parte de su nombre accesible",
+     "fix": "Corrige según la guía de la regla: https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch"
+    },
+    "fr": {
+     "title": "Le contenu textuel des éléments doit aussi se retrouver dans leur intitulé accessible",
+     "fix": "Corrigez selon la documentation de la règle : https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch"
+    },
+    "ar": {
+     "title": "النص الظاهر للعنصر يجب أن يكون جزءًا من اسمه المقروء لقارئ الشاشة",
+     "fix": "أصلح وفق إرشادات القاعدة: https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch"
+    }
+   }
+  },
+  {
+   "rule": "a11y:list",
+   "cat": "a11y",
+   "sev": "medium",
+   "axeId": "list",
+   "axeHelp": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": "3× .checkbox:nth-child(2) > ul"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "1× .checkbox:nth-child(7) > ul"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "1× .checkbox:nth-child(7) > ul"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "1× .checkbox:nth-child(7) > ul"
+    }
+   ],
+   "id": "QA-010",
+   "text": {
+    "en": {
+     "title": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "fix": "Fix as described in the rule guidance: https://dequeuniversity.com/rules/axe/4.14/list"
+    },
+    "es": {
+     "title": "<ul> y <ol> solo deben contener directamente elementos <li>, <script> o <template>",
+     "fix": "Corrige según la guía de la regla: https://dequeuniversity.com/rules/axe/4.14/list"
+    },
+    "fr": {
+     "title": "<ul> et <ol> ne doivent contenir directement que des éléments <li>, <script> ou <template>",
+     "fix": "Corrigez selon la documentation de la règle : https://dequeuniversity.com/rules/axe/4.14/list"
+    },
+    "ar": {
+     "title": "القوائم <ul> و <ol> يجب أن تحتوي مباشرةً على عناصر <li> فقط",
+     "fix": "أصلح وفق إرشادات القاعدة: https://dequeuniversity.com/rules/axe/4.14/list"
+    }
+   }
+  },
+  {
+   "rule": "soft-404",
+   "cat": "functional",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/qa-audit-missing-page-mwh2af2v",
+     "detail": "HTTP 200"
+    }
+   ],
+   "id": "QA-011",
+   "text": {
+    "en": {
+     "title": "Unknown URLs do not return a 404 status",
+     "fix": "Configure the server so that non-existent pages answer with HTTP 404 and show a helpful 'not found' page. Otherwise search engines index error pages as real content."
+    },
+    "es": {
+     "title": "Las URL inexistentes no devuelven estado 404",
+     "fix": "Configura el servidor para que las páginas inexistentes respondan con HTTP 404 y muestren una página de «no encontrado» útil. Si no, los buscadores indexan páginas de error como contenido real."
+    },
+    "fr": {
+     "title": "Les URL inexistantes ne renvoient pas un statut 404",
+     "fix": "Configurez le serveur pour que les pages inexistantes répondent en HTTP 404 avec une page « introuvable » utile. Sinon les moteurs indexent des pages d'erreur comme du contenu réel."
+    },
+    "ar": {
+     "title": "الروابط غير الموجودة لا تُرجع الحالة 404",
+     "fix": "اضبط الخادم ليُرجع الحالة 404 للصفحات غير الموجودة مع صفحة «غير موجود» مفيدة، وإلا ستفهرس محركات البحث صفحات الخطأ كمحتوى حقيقي."
+    }
+   }
+  },
+  {
+   "rule": "small-tap-targets",
+   "cat": "mobile",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+     "detail": "10× a.text-white, a, a"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+     "detail": "10× a.text-white, a, a"
+    }
+   ],
+   "id": "QA-012",
+   "text": {
+    "en": {
+     "title": "Tap targets too small on a phone",
+     "fix": "Give links and buttons a touch area of at least 24×24 px (44×44 px recommended) with enough spacing."
+    },
+    "es": {
+     "title": "Zonas táctiles demasiado pequeñas en el móvil",
+     "fix": "Da a enlaces y botones un área táctil de al menos 24×24 px (recomendado 44×44 px) con separación suficiente."
+    },
+    "fr": {
+     "title": "Zones tactiles trop petites sur mobile",
+     "fix": "Donnez aux liens et boutons une zone tactile d'au moins 24×24 px (44×44 px recommandé) avec un espacement suffisant."
+    },
+    "ar": {
+     "title": "عناصر اللمس صغيرة جدًا على الجوال",
+     "fix": "اجعل مساحة اللمس للروابط والأزرار 24×24 بكسل على الأقل (يُفضَّل 44×44) مع تباعد كافٍ."
+    }
+   }
+  },
+  {
+   "rule": "cookie-flags",
+   "cat": "security",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com",
+     "detail": "_ga: Secure"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com",
+     "detail": "_ga_0BJFXRKTYC: Secure"
+    }
+   ],
+   "id": "QA-013",
+   "text": {
+    "en": {
+     "title": "Cookies without Secure / HttpOnly / SameSite flags",
+     "fix": "Set Secure, HttpOnly and SameSite on session and authentication cookies so scripts cannot read them and they are never sent over an insecure connection."
+    },
+    "es": {
+     "title": "Cookies sin los atributos Secure / HttpOnly / SameSite",
+     "fix": "Activa Secure, HttpOnly y SameSite en las cookies de sesión y autenticación para que no puedan leerse desde scripts ni enviarse por conexiones inseguras."
+    },
+    "fr": {
+     "title": "Cookies sans attributs Secure / HttpOnly / SameSite",
+     "fix": "Activez Secure, HttpOnly et SameSite sur les cookies de session et d'authentification afin qu'ils ne soient ni lisibles par des scripts ni envoyés sur une connexion non sécurisée."
+    },
+    "ar": {
+     "title": "ملفات تعريف الارتباط (Cookies) بدون الخصائص Secure / HttpOnly / SameSite",
+     "fix": "فعّل الخصائص Secure و HttpOnly و SameSite لكوكيز الجلسة والمصادقة حتى لا تُقرأ عبر السكربتات ولا تُرسل عبر اتصال غير آمن."
+    }
+   }
+  },
+  {
+   "rule": "missing-xcto",
+   "cat": "security",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": ""
+    }
+   ],
+   "id": "QA-014",
+   "text": {
+    "en": {
+     "title": "No X-Content-Type-Options header",
+     "fix": "Send X-Content-Type-Options: nosniff."
+    },
+    "es": {
+     "title": "Falta la cabecera X-Content-Type-Options",
+     "fix": "Envía X-Content-Type-Options: nosniff."
+    },
+    "fr": {
+     "title": "En-tête X-Content-Type-Options absent",
+     "fix": "Envoyez X-Content-Type-Options: nosniff."
+    },
+    "ar": {
+     "title": "ترويسة X-Content-Type-Options غير موجودة",
+     "fix": "أرسل الترويسة X-Content-Type-Options: nosniff."
+    }
+   }
+  },
+  {
+   "rule": "missing-referrer-policy",
+   "cat": "security",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": ""
+    }
+   ],
+   "id": "QA-015",
+   "text": {
+    "en": {
+     "title": "No Referrer-Policy header",
+     "fix": "Send Referrer-Policy: strict-origin-when-cross-origin."
+    },
+    "es": {
+     "title": "Falta la cabecera Referrer-Policy",
+     "fix": "Envía Referrer-Policy: strict-origin-when-cross-origin."
+    },
+    "fr": {
+     "title": "En-tête Referrer-Policy absent",
+     "fix": "Envoyez Referrer-Policy: strict-origin-when-cross-origin."
+    },
+    "ar": {
+     "title": "ترويسة Referrer-Policy غير موجودة",
+     "fix": "أرسل الترويسة Referrer-Policy: strict-origin-when-cross-origin."
+    }
+   }
+  },
+  {
+   "rule": "h1-issues",
+   "cat": "seo",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/category/hand-tools",
+     "detail": "0 × <h1>"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/power-tools",
+     "detail": "0 × <h1>"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/other",
+     "detail": "0 × <h1>"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "0 × <h1>"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/contact",
+     "detail": "0 × <h1>"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/auth/login",
+     "detail": "0 × <h1>"
+    }
+   ],
+   "id": "QA-016",
+   "text": {
+    "en": {
+     "title": "Missing or multiple H1 headings",
+     "fix": "Use exactly one H1 per page that states what the page is about."
+    },
+    "es": {
+     "title": "Falta el encabezado H1 o hay varios",
+     "fix": "Usa exactamente un H1 por página que indique de qué trata."
+    },
+    "fr": {
+     "title": "Titre H1 absent ou multiple",
+     "fix": "Utilisez exactement un H1 par page, décrivant son sujet."
+    },
+    "ar": {
+     "title": "عنوان H1 مفقود أو مكرَّر",
+     "fix": "استخدم عنوان H1 واحدًا فقط في كل صفحة يوضّح موضوعها."
+    }
+   }
+  },
+  {
+   "rule": "duplicate-title",
+   "cat": "seo",
+   "sev": "low",
+   "instances": [
+    {
+     "url": "https://practicesoftwaretesting.com/",
+     "detail": "“Practice Software Testing - Toolshop - v5.0”"
+    },
+    {
+     "url": "https://practicesoftwaretesting.com/category/special-tools",
+     "detail": "“Practice Software Testing - Toolshop - v5.0”"
+    }
+   ],
+   "id": "QA-017",
+   "text": {
+    "en": {
+     "title": "Several pages share the same title",
+     "fix": "Write a distinct title for each page so users and search engines can tell them apart."
+    },
+    "es": {
+     "title": "Varias páginas comparten el mismo título",
+     "fix": "Escribe un título distinto para cada página, para que usuarios y buscadores puedan diferenciarlas."
+    },
+    "fr": {
+     "title": "Plusieurs pages partagent le même titre",
+     "fix": "Rédigez un titre distinct pour chaque page afin que les utilisateurs et les moteurs puissent les distinguer."
+    },
+    "ar": {
+     "title": "عدة صفحات تحمل العنوان نفسه",
+     "fix": "اكتب عنوانًا مختلفًا لكل صفحة ليتمكن المستخدمون ومحركات البحث من التمييز بينها."
+    }
+   }
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://practicesoftwaretesting.com/",
+   "finalUrl": "https://practicesoftwaretesting.com/",
+   "status": 200,
+   "title": "Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 213,
+    "lcp": 988,
+    "cls": 0,
+    "bytes": 535828,
+    "requests": 49
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/category/hand-tools",
+   "finalUrl": "https://practicesoftwaretesting.com/category/hand-tools",
+   "status": 200,
+   "title": "Hand Tools - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 63,
+    "lcp": 592,
+    "cls": 0.284,
+    "bytes": 517530,
+    "requests": 47
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/category/power-tools",
+   "finalUrl": "https://practicesoftwaretesting.com/category/power-tools",
+   "status": 200,
+   "title": "Power Tools - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 47,
+    "lcp": 564,
+    "cls": 0.28,
+    "bytes": 481157,
+    "requests": 46
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/category/other",
+   "finalUrl": "https://practicesoftwaretesting.com/category/other",
+   "status": 200,
+   "title": "Other - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 49,
+    "lcp": 640,
+    "cls": 0.168,
+    "bytes": 735952,
+    "requests": 47
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/category/special-tools",
+   "finalUrl": "https://practicesoftwaretesting.com/category/special-tools",
+   "status": 200,
+   "title": "Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 63,
+    "lcp": 328,
+    "cls": 0.273,
+    "bytes": 349295,
+    "requests": 38
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/rentals",
+   "finalUrl": "https://practicesoftwaretesting.com/rentals",
+   "status": 200,
+   "title": "Rentals Overview - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 49,
+    "lcp": 552,
+    "cls": 0.187,
+    "bytes": 426075,
+    "requests": 34
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/contact",
+   "finalUrl": "https://practicesoftwaretesting.com/contact",
+   "status": 200,
+   "title": "Contact Us - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 45,
+    "lcp": 292,
+    "cls": 0.149,
+    "bytes": 350600,
+    "requests": 33
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/auth/login",
+   "finalUrl": "https://practicesoftwaretesting.com/auth/login",
+   "status": 200,
+   "title": "Login - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 45,
+    "lcp": 292,
+    "cls": 0.114,
+    "bytes": 362532,
+    "requests": 34
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+   "finalUrl": "https://practicesoftwaretesting.com/product/01M7E4MS91NESZMTQB1H95K7QD",
+   "status": 200,
+   "title": "Combination Pliers - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 61,
+    "lcp": 528,
+    "cls": 0.254,
+    "bytes": 618076,
+    "requests": 40
+   }
+  },
+  {
+   "url": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+   "finalUrl": "https://practicesoftwaretesting.com/product/01M7E4MS93A0YN78HHZGYHCTD1",
+   "status": 200,
+   "title": "Pliers - Practice Software Testing - Toolshop - v5.0",
+   "metrics": {
+    "ttfb": 45,
+    "lcp": 480,
+    "cls": 0.315,
+    "bytes": 617310,
+    "requests": 40
+   }
+  }
+ ],
+ "forms": [
+  {
+   "page": "https://practicesoftwaretesting.com/",
+   "action": "https://practicesoftwaretesting.com/",
+   "method": "get",
+   "fields": [
+    "select-one"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/",
+   "action": "https://practicesoftwaretesting.com/",
+   "method": "get",
+   "fields": [
+    "search-query"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/category/hand-tools",
+   "action": "https://practicesoftwaretesting.com/category/hand-tools",
+   "method": "get",
+   "fields": [
+    "select-one"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/category/power-tools",
+   "action": "https://practicesoftwaretesting.com/category/power-tools",
+   "method": "get",
+   "fields": [
+    "select-one"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/category/other",
+   "action": "https://practicesoftwaretesting.com/category/other",
+   "method": "get",
+   "fields": [
+    "select-one"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/category/special-tools",
+   "action": "https://practicesoftwaretesting.com/category/special-tools",
+   "method": "get",
+   "fields": [
+    "select-one"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/contact",
+   "action": "https://practicesoftwaretesting.com/contact",
+   "method": "get",
+   "fields": [
+    "first_name",
+    "last_name",
+    "email",
+    "subject",
+    "message",
+    "attachment"
+   ]
+  },
+  {
+   "page": "https://practicesoftwaretesting.com/auth/login",
+   "action": "https://practicesoftwaretesting.com/auth/login",
+   "method": "get",
+   "fields": [
+    "email",
+    "password"
+   ]
+  }
+ ]
+}
