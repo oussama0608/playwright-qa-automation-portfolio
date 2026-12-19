@@ -14,7 +14,8 @@
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit",
     "screenshots": "node scripts/capture-screenshots.mjs",
-    "estimate": "node business/estimator.mjs"
+    "estimate": "node business/estimator.mjs",
+    "audit": "node audit/site-audit.mjs"
   },
   "engines": {
     "node": ">=20.12"
@@ -22,6 +23,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
+    "axe-core": "^4.14.0",
     "typescript": "^7.0.2"
   }
 }

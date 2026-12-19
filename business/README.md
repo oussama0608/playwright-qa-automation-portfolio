@@ -5,6 +5,10 @@
 | [upwork-service.md](upwork-service.md) | Upwork profile title, overview, skills, Project Catalog item |
 | [fiverr-gig.md](fiverr-gig.md) | Fiverr gig title, description, tags, FAQ |
 | [pricing-packages.md](pricing-packages.md) | 3 packages + add-ons (prices derived from the estimator) |
+| [launch-audit-service.md](launch-audit-service.md) | Launch-Readiness Audit: gig copy, 3 packages ($49 / $99 / $199), FAQ. Backed by the tool in `audit/` |
+| [khamsat-service.md](khamsat-service.md) | Audit service for Khamsat, in Arabic: title, description, base price + upgrades |
+| [fiverr-gig-audit.md](fiverr-gig-audit.md) | Audit gig for Fiverr: title, tags, 3 packages, description, requirements, FAQ |
+| [gig-images/](gig-images/) | Cover images (1280×769), regenerated with `node scripts/gig-images.mjs` |
 | [proposal-template.md](proposal-template.md) | Short, personalised proposals that get replies |
 | [final-report-template.md](final-report-template.md) | Client delivery report (see `docs/sample-test-report.md` for a filled example) |
 | [project-acceptance-checklist.md](project-acceptance-checklist.md) | Go/no-go before accepting a job (legal, technical, commercial) |

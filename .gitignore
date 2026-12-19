@@ -5,3 +5,9 @@ blob-report/
 playwright/.cache/
 .env
 *.log
+
+# Audit runs for clients (never publish client reports)
+audit-output/
+
+# Private sales pipeline: leads, proposals, tracker
+pipeline/
